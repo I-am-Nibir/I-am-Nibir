@@ -71,7 +71,7 @@ Fundamentals & writing:
 
 ## GitHub stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=I-am-Nibir&show_icons=true&theme=default)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=I-am-Nibir&show_icons=true&theme=default&include_all_commits=true&count_private=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=I-am-Nibir&layout=compact)
 
 ---
